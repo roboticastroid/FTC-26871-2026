@@ -81,8 +81,8 @@ public class BioBuzzStarterbotTeleopRotationMecanum extends OpMode {
      * enough to make a successful throw.
      */
     
-    public final int LAUNCHER1_TARGET_VELOCITY = 1275; //lowered from example code
-    public final int LAUNCHER1_MIN_VELOCITY = 1230; //lowered fom example code
+    public final int LAUNCHER1_TARGET_VELOCITY = 1190; //lowered from example code
+    public final int LAUNCHER1_MIN_VELOCITY = 1180; //lowered fom example code
 
     public final int LAUNCHER2_TARGET_VELOCITY = 1500; //lowered from example code
     public final int LAUNCHER2_MIN_VELOCITY = 1465; //lowered fom example code
