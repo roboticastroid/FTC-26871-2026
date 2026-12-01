@@ -146,7 +146,7 @@ public class secondTipAuto extends LinearOpMode {
         float gardenDistance1 = 30;
         float gardenDistance2 = 30;
         sleep(10000);
-        launch(1200, 5000);
+        launch(1350, 5000);
         // driveStraight(DRIVE_SPEED, 3.0, 0.0);    // Drive Forward 3"
 
         driveStraight( TURN_SPEED, 15, 0);
